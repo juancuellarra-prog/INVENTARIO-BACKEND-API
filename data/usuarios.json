@@ -1,0 +1,33 @@
+[ {
+  "id" : 2,
+  "nombre" : "Diego",
+  "correo" : "asdasd@hotmail.com",
+  "edad" : 11,
+  "rol" : "user",
+  "estado" : true,
+  "contraseña" : "qweqweqwe"
+}, {
+  "id" : 3,
+  "nombre" : "Juan Josè Cuellar",
+  "correo" : "cuellar@juan.com",
+  "edad" : 13,
+  "rol" : "admin",
+  "estado" : true,
+  "contraseña" : "12345"
+}, {
+  "id" : 4,
+  "nombre" : "Diego",
+  "correo" : "diego@diego.com",
+  "edad" : 23,
+  "rol" : "user",
+  "estado" : true,
+  "contraseña" : "asdasdasd"
+}, {
+  "id" : 6,
+  "nombre" : "Evelyn ",
+  "correo" : "eve@123",
+  "edad" : 14,
+  "rol" : "admin",
+  "estado" : false,
+  "contraseña" : "12345"
+} ]
